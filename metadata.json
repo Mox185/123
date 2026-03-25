@@ -1,0 +1,5 @@
+{
+  "name": "AI Furniture Design System",
+  "description": "A comprehensive system for furniture design using Gemini Vision for analysis, parametric modeling for DXF generation, and AI-driven modifications.",
+  "requestFramePermissions": []
+}
